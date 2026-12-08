@@ -1,0 +1,33 @@
+[package]
+name = "peek-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Read-only inspection of remote servers over SSH (ls, cat, tail, grep, ps, df, free, uptime, tree, systemctl status) with named profiles and table/json/csv output, built for pairing with an LLM."
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/peek-rust"
+readme = "README.md"
+keywords = ["ssh", "server", "llm", "read-only", "cli"]
+categories = ["command-line-utilities"]
+exclude = ["/banners", "/bucket", "/.github"]
+
+[[bin]]
+name = "peek"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+serde = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+dialoguer = { version = "0.12", default-features = false }
+self_update = { version = "1.3", default-features = false, features = ["ureq", "rustls", "github", "archive-zip", "compression-zip-deflate", "archive-tar", "compression-tar-gz"] }
+self-replace = "1"
+terminal_size = "0.4"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_Console"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
