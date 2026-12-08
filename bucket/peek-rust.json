@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/peek-rust/releases/download/0.1.0/peek-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "5cdf7dd6e6a861b3ad33de09cdf1529e9570068f6a358dea09a52805fbb745dd"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/peek-rust/releases/download/0.1.0/peek-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "495b44c35f5a675e0a7cfe2e1b97141a10ed6aa952ed8235fe6fe62a9a567a66"
     }
   },
   "bin": "peek.exe",
