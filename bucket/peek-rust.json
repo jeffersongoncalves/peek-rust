@@ -1,17 +1,17 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read-only inspection of remote servers over SSH (ls, cat, tail, grep, ps, df, free, uptime, tree, systemctl status) with named profiles and table/json/csv output.",
   "homepage": "https://github.com/jeffersongoncalves/peek-rust",
   "license": "MIT",
   "notes": "Installs as `peek`. Run `composer global remove jeffersongoncalves/peek-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/peek-rust/releases/download/0.1.1/peek-rust-0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "85876ddfcbaabb4d7d87836151c2c5d4b9f4e39121d21bdd7a2369b07c921298"
+      "url": "https://github.com/jeffersongoncalves/peek-rust/releases/download/0.1.2/peek-rust-0.1.2-x86_64-pc-windows-msvc.zip",
+      "hash": "c248ec27a75ab7273e18cf64a1dde6f771b0035832b2c678b8a2a9c15c64fc2d"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/peek-rust/releases/download/0.1.1/peek-rust-0.1.1-aarch64-pc-windows-msvc.zip",
-      "hash": "1aaef59ed5d0b6eb15ee75001ab8e124d4481257d98406a7f7fd8321e765c6bc"
+      "url": "https://github.com/jeffersongoncalves/peek-rust/releases/download/0.1.2/peek-rust-0.1.2-aarch64-pc-windows-msvc.zip",
+      "hash": "0591b05d041e80a4747012f4e08a0f8c422dc01afde3079ede8d76621be8ce49"
     }
   },
   "bin": "peek.exe",
