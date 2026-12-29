@@ -46,7 +46,7 @@ winget install JeffersonGoncalves.PeekRust
 **Cargo**
 
 ```console
-cargo install peek-rust
+cargo install jeffersongoncalves-peek-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/peek-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `peek.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
